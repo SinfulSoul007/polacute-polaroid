@@ -70,7 +70,7 @@ A modern, offline-first web app that lets you create stunning polaroid-style pho
 
 ```bash
 # Clone the repository
-git clone https://github.com/[your-username]/polacute-polaroid.git
+git clone https://github.com/SinfulSoul007/polacute-polaroid.git
 cd polacute-polaroid
 
 # Install dependencies
@@ -216,4 +216,4 @@ Inspired by the nostalgia of instant film photography and the desire to create a
 
 ---
 
-Made with ❤️ and ☕ | Built with Claude Code | [Report an Issue](https://github.com/[your-username]/polacute-polaroid/issues)
+Made with ❤️ and ☕ | Built with Claude Code | [Report an Issue](https://github.com/SinfulSoul007/polacute-polaroid/issues)
